@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add More Images to the Website</title>
+
+    <style>
+        /* ===== GLOBAL STYLES ===== */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            background-color: #ff6f61;
+            color: white;
+            padding: 25px;
+        }
+
+        nav a {
+            color: white;
+            margin: 12px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* ===== MAIN CONTENT ===== */
+        main {
+            padding: 30px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        /* ===== IMAGE GALLERY ===== */
+        .gallery {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .gallery div {
+            background-color: white;
+            padding: 10px;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            width: 220px;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        .caption {
+            margin-top: 8px;
+            font-weight: bold;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Add More Images to the Website</h1>
+    <p>HTML & CSS Practice Project</p>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Gallery</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+    <!-- INTRO SECTION -->
+    <section>
+        <h2>Welcome</h2>
+        <p>
+            This project demonstrates how to add more images to a website using
+            HTML and CSS. The images are arranged in a clean gallery layout with
+            simple hover effects.
+        </p>
+    </section>
+
+    <!-- IMAGE GALLERY SECTION -->
+    <section>
+        <h2>Image Gallery</h2>
+
+        <div class="gallery">
+            <div>
+                <img src="https://via.placeholder.com/300" alt="Nature Image">
+                <div class="caption">Nature</div>
+            </div>
+
+            <div>
+                <img src="https://via.placeholder.com/300" alt="Technology Image">
+                <div class="caption">Technology</div>
+            </div>
+
+            <div>
+                <img src="https://via.placeholder.com/300" alt="Education Image">
+                <div class="caption">Education</div>
+            </div>
+
+            <div>
+                <img src="https://via.placeholder.com/300" alt="Animals Image">
+                <div class="caption">Animals</div>
+            </div>
+
+            <div>
+                <img src="https://via.placeholder.com/300" alt="Travel Image">
+                <div class="caption">Travel</div>
+            </div>
+
+            <div>
+                <img src="https://via.placeholder.com/300" alt="Coding Image">
+                <div class="caption">Coding</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section>
+        <h2>About This Project</h2>
+        <p>
+            This is a single-page website created as part of a Codingal practice
+            activity. It uses HTML for structure and CSS for styling and layout.
+            Multiple images have been added to fulfill the project requirement.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 My Website | HTML & CSS Project</p>
+</footer>
+
+</body>
+</html>
